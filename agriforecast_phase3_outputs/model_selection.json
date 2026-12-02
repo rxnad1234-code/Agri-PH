@@ -1,0 +1,10 @@
+{
+  "selected_by": "2025 validation MAE",
+  "selection_by_horizon": {
+    "1": "Random Forest",
+    "2": "Random Forest",
+    "3": "Random Forest"
+  },
+  "latest_psa_month": "2026-09-01",
+  "notes": "Prices are estimates of monthly regional averages, not guaranteed shop prices."
+}

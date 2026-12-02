@@ -1,0 +1,271 @@
+﻿region,vegetable,origin_date,target_date,selected_method,forecast_price_php_per_kg,horizon_months
+BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,Ampalaya,2026-09-01,2026-10-01,Random Forest,107.92852638148888,1
+BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,Ampalaya,2026-09-01,2026-11-01,Random Forest,109.78010480699851,2
+BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,Ampalaya,2026-09-01,2026-12-01,Random Forest,111.53715730820106,3
+BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,Chayote,2026-09-01,2026-10-01,Random Forest,41.984074347643094,1
+BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,Chayote,2026-09-01,2026-11-01,Random Forest,42.612654169672915,2
+BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,Chayote,2026-09-01,2026-12-01,Random Forest,41.310184572372044,3
+BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,Cucumber,2026-09-01,2026-10-01,Random Forest,50.99695374579127,1
+BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,Cucumber,2026-09-01,2026-11-01,Random Forest,52.44964447751324,2
+BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,Cucumber,2026-09-01,2026-12-01,Random Forest,54.105731845238076,3
+BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,Eggplant,2026-09-01,2026-10-01,Random Forest,73.08832781084658,1
+BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,Eggplant,2026-09-01,2026-11-01,Random Forest,73.16819625397757,2
+BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,Eggplant,2026-09-01,2026-12-01,Random Forest,73.43667896224147,3
+BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,Tomato,2026-09-01,2026-10-01,Random Forest,101.05496921296292,1
+BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,Tomato,2026-09-01,2026-11-01,Random Forest,104.33288930097682,2
+BARMM - Bangsamoro Autonomous Region in Muslim Mindanao,Tomato,2026-09-01,2026-12-01,Random Forest,109.20868405483404,3
+CAR - Cordillera Administrative Region,Ampalaya,2026-09-01,2026-10-01,Random Forest,127.3407080116643,1
+CAR - Cordillera Administrative Region,Ampalaya,2026-09-01,2026-11-01,Random Forest,126.89359266173642,2
+CAR - Cordillera Administrative Region,Ampalaya,2026-09-01,2026-12-01,Random Forest,133.06297319023565,3
+CAR - Cordillera Administrative Region,Chayote,2026-09-01,2026-10-01,Random Forest,65.12467892316016,1
+CAR - Cordillera Administrative Region,Chayote,2026-09-01,2026-11-01,Random Forest,61.5746021494709,2
+CAR - Cordillera Administrative Region,Chayote,2026-09-01,2026-12-01,Random Forest,65.47107134439631,3
+CAR - Cordillera Administrative Region,Cucumber,2026-09-01,2026-10-01,Random Forest,99.74100079365076,1
+CAR - Cordillera Administrative Region,Cucumber,2026-09-01,2026-11-01,Random Forest,109.20103969548974,2
+CAR - Cordillera Administrative Region,Cucumber,2026-09-01,2026-12-01,Random Forest,102.46111134860506,3
+CAR - Cordillera Administrative Region,Eggplant,2026-09-01,2026-10-01,Random Forest,112.28941815476192,1
+CAR - Cordillera Administrative Region,Eggplant,2026-09-01,2026-11-01,Random Forest,103.21746768578645,2
+CAR - Cordillera Administrative Region,Eggplant,2026-09-01,2026-12-01,Random Forest,99.28230270262146,3
+CAR - Cordillera Administrative Region,Tomato,2026-09-01,2026-10-01,Random Forest,82.13961625457871,1
+CAR - Cordillera Administrative Region,Tomato,2026-09-01,2026-11-01,Random Forest,85.17330744648875,2
+CAR - Cordillera Administrative Region,Tomato,2026-09-01,2026-12-01,Random Forest,82.1428280573593,3
+I - Ilocos Region,Ampalaya,2026-09-01,2026-10-01,Random Forest,131.62838046837416,1
+I - Ilocos Region,Ampalaya,2026-09-01,2026-11-01,Random Forest,134.81514154988525,2
+I - Ilocos Region,Ampalaya,2026-09-01,2026-12-01,Random Forest,142.58969819925449,3
+I - Ilocos Region,Chayote,2026-09-01,2026-10-01,Random Forest,87.77902132786194,1
+I - Ilocos Region,Chayote,2026-09-01,2026-11-01,Random Forest,92.60505311447812,2
+I - Ilocos Region,Chayote,2026-09-01,2026-12-01,Random Forest,78.9265445947571,3
+I - Ilocos Region,Cucumber,2026-09-01,2026-10-01,Random Forest,94.28045969516596,1
+I - Ilocos Region,Cucumber,2026-09-01,2026-11-01,Random Forest,93.42057132936505,2
+I - Ilocos Region,Cucumber,2026-09-01,2026-12-01,Random Forest,98.85775615079369,3
+I - Ilocos Region,Eggplant,2026-09-01,2026-10-01,Random Forest,126.12133605214225,1
+I - Ilocos Region,Eggplant,2026-09-01,2026-11-01,Random Forest,108.41691420153917,2
+I - Ilocos Region,Eggplant,2026-09-01,2026-12-01,Random Forest,96.37471924903804,3
+I - Ilocos Region,Tomato,2026-09-01,2026-10-01,Random Forest,85.01475294011541,1
+I - Ilocos Region,Tomato,2026-09-01,2026-11-01,Random Forest,81.08568287083287,2
+I - Ilocos Region,Tomato,2026-09-01,2026-12-01,Random Forest,84.91137569444442,3
+II - Cagayan Valley,Ampalaya,2026-09-01,2026-10-01,Random Forest,132.00523817357745,1
+II - Cagayan Valley,Ampalaya,2026-09-01,2026-11-01,Random Forest,149.653561956562,2
+II - Cagayan Valley,Ampalaya,2026-09-01,2026-12-01,Random Forest,158.64633668530547,3
+II - Cagayan Valley,Chayote,2026-09-01,2026-10-01,Random Forest,93.90982245647871,1
+II - Cagayan Valley,Chayote,2026-09-01,2026-11-01,Random Forest,76.89348622534875,2
+II - Cagayan Valley,Chayote,2026-09-01,2026-12-01,Random Forest,77.54063503787877,3
+II - Cagayan Valley,Cucumber,2026-09-01,2026-10-01,Random Forest,96.42473902717653,1
+II - Cagayan Valley,Cucumber,2026-09-01,2026-11-01,Random Forest,101.78722713374587,2
+II - Cagayan Valley,Cucumber,2026-09-01,2026-12-01,Random Forest,101.39214915824917,3
+II - Cagayan Valley,Eggplant,2026-09-01,2026-10-01,Random Forest,94.35436724687352,1
+II - Cagayan Valley,Eggplant,2026-09-01,2026-11-01,Random Forest,98.78878179945052,2
+II - Cagayan Valley,Eggplant,2026-09-01,2026-12-01,Random Forest,107.42429724580975,3
+II - Cagayan Valley,Tomato,2026-09-01,2026-10-01,Random Forest,115.61746430999561,1
+II - Cagayan Valley,Tomato,2026-09-01,2026-11-01,Random Forest,116.1767622053872,2
+II - Cagayan Valley,Tomato,2026-09-01,2026-12-01,Random Forest,127.2328444240944,3
+III - Central Luzon,Ampalaya,2026-09-01,2026-10-01,Random Forest,138.1402265346922,1
+III - Central Luzon,Ampalaya,2026-09-01,2026-11-01,Random Forest,159.17119132164132,2
+III - Central Luzon,Ampalaya,2026-09-01,2026-12-01,Random Forest,151.76364972041847,3
+III - Central Luzon,Chayote,2026-09-01,2026-10-01,Random Forest,91.81796975258537,1
+III - Central Luzon,Chayote,2026-09-01,2026-11-01,Random Forest,101.64848380832133,2
+III - Central Luzon,Chayote,2026-09-01,2026-12-01,Random Forest,87.6663085137085,3
+III - Central Luzon,Cucumber,2026-09-01,2026-10-01,Random Forest,118.48895869408372,1
+III - Central Luzon,Cucumber,2026-09-01,2026-11-01,Random Forest,108.45505949074075,2
+III - Central Luzon,Cucumber,2026-09-01,2026-12-01,Random Forest,109.66367774771531,3
+III - Central Luzon,Eggplant,2026-09-01,2026-10-01,Random Forest,122.8736700100825,1
+III - Central Luzon,Eggplant,2026-09-01,2026-11-01,Random Forest,121.9904495226995,2
+III - Central Luzon,Eggplant,2026-09-01,2026-12-01,Random Forest,134.1712901785715,3
+III - Central Luzon,Tomato,2026-09-01,2026-10-01,Random Forest,106.87508739200621,1
+III - Central Luzon,Tomato,2026-09-01,2026-11-01,Random Forest,110.79557176307489,2
+III - Central Luzon,Tomato,2026-09-01,2026-12-01,Random Forest,93.4414206048581,3
+IV-A - CALABARZON,Ampalaya,2026-09-01,2026-10-01,Random Forest,136.4224843043531,1
+IV-A - CALABARZON,Ampalaya,2026-09-01,2026-11-01,Random Forest,152.22999750550375,2
+IV-A - CALABARZON,Ampalaya,2026-09-01,2026-12-01,Random Forest,152.01653855820106,3
+IV-A - CALABARZON,Chayote,2026-09-01,2026-10-01,Random Forest,95.45524042485293,1
+IV-A - CALABARZON,Chayote,2026-09-01,2026-11-01,Random Forest,88.72898923460798,2
+IV-A - CALABARZON,Chayote,2026-09-01,2026-12-01,Random Forest,85.73904050625302,3
+IV-A - CALABARZON,Cucumber,2026-09-01,2026-10-01,Random Forest,101.02563285533908,1
+IV-A - CALABARZON,Cucumber,2026-09-01,2026-11-01,Random Forest,104.64503354076483,2
+IV-A - CALABARZON,Cucumber,2026-09-01,2026-12-01,Random Forest,111.88143893097653,3
+IV-A - CALABARZON,Eggplant,2026-09-01,2026-10-01,Random Forest,121.66375570633066,1
+IV-A - CALABARZON,Eggplant,2026-09-01,2026-11-01,Random Forest,122.22733614417987,2
+IV-A - CALABARZON,Eggplant,2026-09-01,2026-12-01,Random Forest,132.279203207672,3
+IV-A - CALABARZON,Tomato,2026-09-01,2026-10-01,Random Forest,107.70237858067864,1
+IV-A - CALABARZON,Tomato,2026-09-01,2026-11-01,Random Forest,119.92495858285231,2
+IV-A - CALABARZON,Tomato,2026-09-01,2026-12-01,Random Forest,114.90655905182787,3
+IX - Zamboanga Peninsula,Ampalaya,2026-09-01,2026-10-01,Random Forest,96.95340061928813,1
+IX - Zamboanga Peninsula,Ampalaya,2026-09-01,2026-11-01,Random Forest,101.31808756613758,2
+IX - Zamboanga Peninsula,Ampalaya,2026-09-01,2026-12-01,Random Forest,100.38263360690233,3
+IX - Zamboanga Peninsula,Chayote,2026-09-01,2026-10-01,Random Forest,35.10771547619048,1
+IX - Zamboanga Peninsula,Chayote,2026-09-01,2026-11-01,Random Forest,36.10729886733636,2
+IX - Zamboanga Peninsula,Chayote,2026-09-01,2026-12-01,Random Forest,36.82885126863877,3
+IX - Zamboanga Peninsula,Cucumber,2026-09-01,2026-10-01,Random Forest,63.67326409262034,1
+IX - Zamboanga Peninsula,Cucumber,2026-09-01,2026-11-01,Random Forest,67.85222886604136,2
+IX - Zamboanga Peninsula,Cucumber,2026-09-01,2026-12-01,Random Forest,69.5058726310726,3
+IX - Zamboanga Peninsula,Eggplant,2026-09-01,2026-10-01,Random Forest,73.98053127243125,1
+IX - Zamboanga Peninsula,Eggplant,2026-09-01,2026-11-01,Random Forest,76.66369771524776,2
+IX - Zamboanga Peninsula,Eggplant,2026-09-01,2026-12-01,Random Forest,82.0329010087135,3
+IX - Zamboanga Peninsula,Tomato,2026-09-01,2026-10-01,Random Forest,96.4278015271765,1
+IX - Zamboanga Peninsula,Tomato,2026-09-01,2026-11-01,Random Forest,102.39546214826838,2
+IX - Zamboanga Peninsula,Tomato,2026-09-01,2026-12-01,Random Forest,111.56856679894176,3
+MIMAROPA Region,Ampalaya,2026-09-01,2026-10-01,Random Forest,129.21345236152735,1
+MIMAROPA Region,Ampalaya,2026-09-01,2026-11-01,Random Forest,145.76877539613164,2
+MIMAROPA Region,Ampalaya,2026-09-01,2026-12-01,Random Forest,146.95545238395866,3
+MIMAROPA Region,Chayote,2026-09-01,2026-10-01,Random Forest,102.14465248617118,1
+MIMAROPA Region,Chayote,2026-09-01,2026-11-01,Random Forest,111.52990928030309,2
+MIMAROPA Region,Chayote,2026-09-01,2026-12-01,Random Forest,104.94036825396829,3
+MIMAROPA Region,Cucumber,2026-09-01,2026-10-01,Random Forest,97.04263832972579,1
+MIMAROPA Region,Cucumber,2026-09-01,2026-11-01,Random Forest,108.45311226111853,2
+MIMAROPA Region,Cucumber,2026-09-01,2026-12-01,Random Forest,103.0686182058682,3
+MIMAROPA Region,Eggplant,2026-09-01,2026-10-01,Random Forest,123.49632885841012,1
+MIMAROPA Region,Eggplant,2026-09-01,2026-11-01,Random Forest,126.00688476731605,2
+MIMAROPA Region,Eggplant,2026-09-01,2026-12-01,Random Forest,131.0811160563973,3
+MIMAROPA Region,Tomato,2026-09-01,2026-10-01,Random Forest,123.21910935545935,1
+MIMAROPA Region,Tomato,2026-09-01,2026-11-01,Random Forest,136.29982117003368,2
+MIMAROPA Region,Tomato,2026-09-01,2026-12-01,Random Forest,149.2363062830688,3
+NCR - National Capital Region,Ampalaya,2026-09-01,2026-10-01,Random Forest,143.56879384770326,1
+NCR - National Capital Region,Ampalaya,2026-09-01,2026-11-01,Random Forest,158.76295479358598,2
+NCR - National Capital Region,Ampalaya,2026-09-01,2026-12-01,Random Forest,161.3380243386244,3
+NCR - National Capital Region,Chayote,2026-09-01,2026-10-01,Random Forest,120.93271348905728,1
+NCR - National Capital Region,Chayote,2026-09-01,2026-11-01,Random Forest,102.22060111231363,2
+NCR - National Capital Region,Chayote,2026-09-01,2026-12-01,Random Forest,94.18355987854737,3
+NCR - National Capital Region,Cucumber,2026-09-01,2026-10-01,Random Forest,130.50082026052652,1
+NCR - National Capital Region,Cucumber,2026-09-01,2026-11-01,Random Forest,127.18793525733527,2
+NCR - National Capital Region,Cucumber,2026-09-01,2026-12-01,Random Forest,131.34098207671963,3
+NCR - National Capital Region,Eggplant,2026-09-01,2026-10-01,Random Forest,127.25529503968258,1
+NCR - National Capital Region,Eggplant,2026-09-01,2026-11-01,Random Forest,133.07335965099716,2
+NCR - National Capital Region,Eggplant,2026-09-01,2026-12-01,Random Forest,154.09201594308473,3
+NCR - National Capital Region,Tomato,2026-09-01,2026-10-01,Random Forest,124.1678876473064,1
+NCR - National Capital Region,Tomato,2026-09-01,2026-11-01,Random Forest,136.17943106962483,2
+NCR - National Capital Region,Tomato,2026-09-01,2026-12-01,Random Forest,138.47259215668592,3
+Negros Island Region (NIR),Ampalaya,2026-09-01,2026-10-01,Random Forest,113.38197173520925,1
+Negros Island Region (NIR),Ampalaya,2026-09-01,2026-11-01,Random Forest,138.08065413961037,2
+Negros Island Region (NIR),Ampalaya,2026-09-01,2026-12-01,Random Forest,137.9289468719938,3
+Negros Island Region (NIR),Chayote,2026-09-01,2026-10-01,Random Forest,66.68856817557445,1
+Negros Island Region (NIR),Chayote,2026-09-01,2026-11-01,Random Forest,62.9045685846561,2
+Negros Island Region (NIR),Chayote,2026-09-01,2026-12-01,Random Forest,58.50290283998407,3
+Negros Island Region (NIR),Cucumber,2026-09-01,2026-10-01,Random Forest,104.09469953703696,1
+Negros Island Region (NIR),Cucumber,2026-09-01,2026-11-01,Random Forest,116.76710692039435,2
+Negros Island Region (NIR),Cucumber,2026-09-01,2026-12-01,Random Forest,127.64375349777538,3
+Negros Island Region (NIR),Eggplant,2026-09-01,2026-10-01,Random Forest,99.20932500901876,1
+Negros Island Region (NIR),Eggplant,2026-09-01,2026-11-01,Random Forest,108.80607989880491,2
+Negros Island Region (NIR),Eggplant,2026-09-01,2026-12-01,Random Forest,113.37916511752138,3
+Negros Island Region (NIR),Tomato,2026-09-01,2026-10-01,Random Forest,123.8789505501443,1
+Negros Island Region (NIR),Tomato,2026-09-01,2026-11-01,Random Forest,128.87091851851855,2
+Negros Island Region (NIR),Tomato,2026-09-01,2026-12-01,Random Forest,149.12237659030788,3
+V - Bicol Region,Ampalaya,2026-09-01,2026-10-01,Random Forest,130.55638026394902,1
+V - Bicol Region,Ampalaya,2026-09-01,2026-11-01,Random Forest,147.51685478063604,2
+V - Bicol Region,Ampalaya,2026-09-01,2026-12-01,Random Forest,152.9932454365079,3
+V - Bicol Region,Chayote,2026-09-01,2026-10-01,Random Forest,96.49242405904282,1
+V - Bicol Region,Chayote,2026-09-01,2026-11-01,Random Forest,107.48352423941797,2
+V - Bicol Region,Chayote,2026-09-01,2026-12-01,Random Forest,106.2343841480279,3
+V - Bicol Region,Cucumber,2026-09-01,2026-10-01,Random Forest,96.6030272005772,1
+V - Bicol Region,Cucumber,2026-09-01,2026-11-01,Random Forest,104.82451786616157,2
+V - Bicol Region,Cucumber,2026-09-01,2026-12-01,Random Forest,99.91786097883599,3
+V - Bicol Region,Eggplant,2026-09-01,2026-10-01,Random Forest,125.94160369769118,1
+V - Bicol Region,Eggplant,2026-09-01,2026-11-01,Random Forest,118.54983761192514,2
+V - Bicol Region,Eggplant,2026-09-01,2026-12-01,Random Forest,132.84515774110156,3
+V - Bicol Region,Tomato,2026-09-01,2026-10-01,Random Forest,122.19357681369563,1
+V - Bicol Region,Tomato,2026-09-01,2026-11-01,Random Forest,135.0834728505291,2
+V - Bicol Region,Tomato,2026-09-01,2026-12-01,Random Forest,132.93106557030936,3
+VI - Western Visayas,Ampalaya,2026-09-01,2026-10-01,Random Forest,124.51402413558667,1
+VI - Western Visayas,Ampalaya,2026-09-01,2026-11-01,Random Forest,150.75364914553043,2
+VI - Western Visayas,Ampalaya,2026-09-01,2026-12-01,Random Forest,145.6559787861444,3
+VI - Western Visayas,Chayote,2026-09-01,2026-10-01,Random Forest,84.55464629629631,1
+VI - Western Visayas,Chayote,2026-09-01,2026-11-01,Random Forest,89.40538243145745,2
+VI - Western Visayas,Chayote,2026-09-01,2026-12-01,Random Forest,89.28720059546941,3
+VI - Western Visayas,Cucumber,2026-09-01,2026-10-01,Random Forest,95.02028285533912,1
+VI - Western Visayas,Cucumber,2026-09-01,2026-11-01,Random Forest,106.04728558964186,2
+VI - Western Visayas,Cucumber,2026-09-01,2026-12-01,Random Forest,111.26765393819146,3
+VI - Western Visayas,Eggplant,2026-09-01,2026-10-01,Random Forest,128.49823423821553,1
+VI - Western Visayas,Eggplant,2026-09-01,2026-11-01,Random Forest,141.34513078703705,2
+VI - Western Visayas,Eggplant,2026-09-01,2026-12-01,Random Forest,147.12000702861954,3
+VI - Western Visayas,Tomato,2026-09-01,2026-10-01,Random Forest,120.38843562710436,1
+VI - Western Visayas,Tomato,2026-09-01,2026-11-01,Random Forest,123.82512651515148,2
+VI - Western Visayas,Tomato,2026-09-01,2026-12-01,Random Forest,146.1687693151756,3
+VII - Central Visayas,Ampalaya,2026-09-01,2026-10-01,Random Forest,134.8415284398472,1
+VII - Central Visayas,Ampalaya,2026-09-01,2026-11-01,Random Forest,155.1934368152681,2
+VII - Central Visayas,Ampalaya,2026-09-01,2026-12-01,Random Forest,151.27511385882636,3
+VII - Central Visayas,Chayote,2026-09-01,2026-10-01,Random Forest,59.90114669011545,1
+VII - Central Visayas,Chayote,2026-09-01,2026-11-01,Random Forest,60.779367442511194,2
+VII - Central Visayas,Chayote,2026-09-01,2026-12-01,Random Forest,63.48554684591008,3
+VII - Central Visayas,Cucumber,2026-09-01,2026-10-01,Random Forest,84.53175252825878,1
+VII - Central Visayas,Cucumber,2026-09-01,2026-11-01,Random Forest,99.23977900132276,2
+VII - Central Visayas,Cucumber,2026-09-01,2026-12-01,Random Forest,111.45300371642249,3
+VII - Central Visayas,Eggplant,2026-09-01,2026-10-01,Random Forest,128.12388868446365,1
+VII - Central Visayas,Eggplant,2026-09-01,2026-11-01,Random Forest,122.31181426166424,2
+VII - Central Visayas,Eggplant,2026-09-01,2026-12-01,Random Forest,133.08136121332376,3
+VII - Central Visayas,Tomato,2026-09-01,2026-10-01,Random Forest,122.18572524420024,1
+VII - Central Visayas,Tomato,2026-09-01,2026-11-01,Random Forest,124.88318743386246,2
+VII - Central Visayas,Tomato,2026-09-01,2026-12-01,Random Forest,150.11985930134688,3
+VIII - Eastern Visayas,Ampalaya,2026-09-01,2026-10-01,Random Forest,123.65240529100528,1
+VIII - Eastern Visayas,Ampalaya,2026-09-01,2026-11-01,Random Forest,136.77775496031745,2
+VIII - Eastern Visayas,Ampalaya,2026-09-01,2026-12-01,Random Forest,137.48549066385002,3
+VIII - Eastern Visayas,Chayote,2026-09-01,2026-10-01,Random Forest,55.47757632598882,1
+VIII - Eastern Visayas,Chayote,2026-09-01,2026-11-01,Random Forest,58.15094892977394,2
+VIII - Eastern Visayas,Chayote,2026-09-01,2026-12-01,Random Forest,59.76748593374218,3
+VIII - Eastern Visayas,Cucumber,2026-09-01,2026-10-01,Random Forest,98.69758933982686,1
+VIII - Eastern Visayas,Cucumber,2026-09-01,2026-11-01,Random Forest,108.30848122595002,2
+VIII - Eastern Visayas,Cucumber,2026-09-01,2026-12-01,Random Forest,100.45908805916308,3
+VIII - Eastern Visayas,Eggplant,2026-09-01,2026-10-01,Random Forest,111.66762969276085,1
+VIII - Eastern Visayas,Eggplant,2026-09-01,2026-11-01,Random Forest,123.52113852513227,2
+VIII - Eastern Visayas,Eggplant,2026-09-01,2026-12-01,Random Forest,125.174253254847,3
+VIII - Eastern Visayas,Tomato,2026-09-01,2026-10-01,Random Forest,124.98041789344914,1
+VIII - Eastern Visayas,Tomato,2026-09-01,2026-11-01,Random Forest,123.91063541666658,2
+VIII - Eastern Visayas,Tomato,2026-09-01,2026-12-01,Random Forest,140.86345995671002,3
+X - Northern Mindanao,Ampalaya,2026-09-01,2026-10-01,Random Forest,100.1392283700096,1
+X - Northern Mindanao,Ampalaya,2026-09-01,2026-11-01,Random Forest,107.61970387667886,2
+X - Northern Mindanao,Ampalaya,2026-09-01,2026-12-01,Random Forest,112.42306360930733,3
+X - Northern Mindanao,Chayote,2026-09-01,2026-10-01,Random Forest,45.424427663540165,1
+X - Northern Mindanao,Chayote,2026-09-01,2026-11-01,Random Forest,44.81652779280906,2
+X - Northern Mindanao,Chayote,2026-09-01,2026-12-01,Random Forest,45.9971809493747,3
+X - Northern Mindanao,Cucumber,2026-09-01,2026-10-01,Random Forest,66.07199212384837,1
+X - Northern Mindanao,Cucumber,2026-09-01,2026-11-01,Random Forest,64.50510211640213,2
+X - Northern Mindanao,Cucumber,2026-09-01,2026-12-01,Random Forest,67.84147281144779,3
+X - Northern Mindanao,Eggplant,2026-09-01,2026-10-01,Random Forest,82.37435135952009,1
+X - Northern Mindanao,Eggplant,2026-09-01,2026-11-01,Random Forest,83.16491022126021,2
+X - Northern Mindanao,Eggplant,2026-09-01,2026-12-01,Random Forest,89.57678750763128,3
+X - Northern Mindanao,Tomato,2026-09-01,2026-10-01,Random Forest,97.76304047619047,1
+X - Northern Mindanao,Tomato,2026-09-01,2026-11-01,Random Forest,103.63044972643097,2
+X - Northern Mindanao,Tomato,2026-09-01,2026-12-01,Random Forest,117.88039731842231,3
+XI - Davao Region,Ampalaya,2026-09-01,2026-10-01,Random Forest,93.11698990847115,1
+XI - Davao Region,Ampalaya,2026-09-01,2026-11-01,Random Forest,99.09120853220853,2
+XI - Davao Region,Ampalaya,2026-09-01,2026-12-01,Random Forest,95.46599767362268,3
+XI - Davao Region,Chayote,2026-09-01,2026-10-01,Random Forest,40.73426240079365,1
+XI - Davao Region,Chayote,2026-09-01,2026-11-01,Random Forest,40.068957908064164,2
+XI - Davao Region,Chayote,2026-09-01,2026-12-01,Random Forest,40.939665758778254,3
+XI - Davao Region,Cucumber,2026-09-01,2026-10-01,Random Forest,69.04715955479703,1
+XI - Davao Region,Cucumber,2026-09-01,2026-11-01,Random Forest,71.44427665343916,2
+XI - Davao Region,Cucumber,2026-09-01,2026-12-01,Random Forest,71.61829417503789,3
+XI - Davao Region,Eggplant,2026-09-01,2026-10-01,Random Forest,81.1635908279221,1
+XI - Davao Region,Eggplant,2026-09-01,2026-11-01,Random Forest,85.71499376202505,2
+XI - Davao Region,Eggplant,2026-09-01,2026-12-01,Random Forest,84.93755199175826,3
+XI - Davao Region,Tomato,2026-09-01,2026-10-01,Random Forest,87.7967456349207,1
+XI - Davao Region,Tomato,2026-09-01,2026-11-01,Random Forest,85.5964697631073,2
+XI - Davao Region,Tomato,2026-09-01,2026-12-01,Random Forest,88.21749573412701,3
+XII - SOCCSKSARGEN,Ampalaya,2026-09-01,2026-10-01,Random Forest,85.6408591149591,1
+XII - SOCCSKSARGEN,Ampalaya,2026-09-01,2026-11-01,Random Forest,91.33439955831209,2
+XII - SOCCSKSARGEN,Ampalaya,2026-09-01,2026-12-01,Random Forest,91.51794608285235,3
+XII - SOCCSKSARGEN,Chayote,2026-09-01,2026-10-01,Random Forest,38.03008561507936,1
+XII - SOCCSKSARGEN,Chayote,2026-09-01,2026-11-01,Random Forest,37.792949476911964,2
+XII - SOCCSKSARGEN,Chayote,2026-09-01,2026-12-01,Random Forest,37.80961396705148,3
+XII - SOCCSKSARGEN,Cucumber,2026-09-01,2026-10-01,Random Forest,60.5565988936989,1
+XII - SOCCSKSARGEN,Cucumber,2026-09-01,2026-11-01,Random Forest,61.89967879689755,2
+XII - SOCCSKSARGEN,Cucumber,2026-09-01,2026-12-01,Random Forest,62.22927646705144,3
+XII - SOCCSKSARGEN,Eggplant,2026-09-01,2026-10-01,Random Forest,68.90244908910535,1
+XII - SOCCSKSARGEN,Eggplant,2026-09-01,2026-11-01,Random Forest,74.25117665945164,2
+XII - SOCCSKSARGEN,Eggplant,2026-09-01,2026-12-01,Random Forest,77.63558212782587,3
+XII - SOCCSKSARGEN,Tomato,2026-09-01,2026-10-01,Random Forest,67.5960241032116,1
+XII - SOCCSKSARGEN,Tomato,2026-09-01,2026-11-01,Random Forest,72.97263072390574,2
+XII - SOCCSKSARGEN,Tomato,2026-09-01,2026-12-01,Random Forest,80.32709645655265,3
+XIII - Caraga,Ampalaya,2026-09-01,2026-10-01,Random Forest,121.80242463023092,1
+XIII - Caraga,Ampalaya,2026-09-01,2026-11-01,Random Forest,120.00785994607241,2
+XIII - Caraga,Ampalaya,2026-09-01,2026-12-01,Random Forest,124.39650390639461,3
+XIII - Caraga,Chayote,2026-09-01,2026-10-01,Random Forest,50.12071818482443,1
+XIII - Caraga,Chayote,2026-09-01,2026-11-01,Random Forest,50.840223956830215,2
+XIII - Caraga,Chayote,2026-09-01,2026-12-01,Random Forest,49.250132043650794,3
+XIII - Caraga,Cucumber,2026-09-01,2026-10-01,Random Forest,82.3332251232564,1
+XIII - Caraga,Cucumber,2026-09-01,2026-11-01,Random Forest,85.47458823653201,2
+XIII - Caraga,Cucumber,2026-09-01,2026-12-01,Random Forest,83.16802550805677,3
+XIII - Caraga,Eggplant,2026-09-01,2026-10-01,Random Forest,91.17689554172678,1
+XIII - Caraga,Eggplant,2026-09-01,2026-11-01,Random Forest,97.78794491041364,2
+XIII - Caraga,Eggplant,2026-09-01,2026-12-01,Random Forest,94.89215257936509,3
+XIII - Caraga,Tomato,2026-09-01,2026-10-01,Random Forest,102.38579524410777,1
+XIII - Caraga,Tomato,2026-09-01,2026-11-01,Random Forest,105.0999776302401,2
+XIII - Caraga,Tomato,2026-09-01,2026-12-01,Random Forest,125.22690416065421,3
